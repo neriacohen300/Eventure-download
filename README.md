@@ -25,14 +25,18 @@ self-test** entry in the Start menu checks that everything works on your PC.
 - Captions and text slides, with styles, colour emoji and Hebrew done right.
 - Ken Burns movement, many kinds of transitions, your own lens flare videos, cropping.
 - Export to MP4 (for the PC or WhatsApp) or to a folder for Adobe Premiere Pro.
+- Several pictures on one slide (collages), moved by hand; import of PowerPoint shows.
 - *Collect Project* puts a show and all its photos and music in one folder, to move to another PC.
 
 ## Updates
-**Help → Check for updates** looks here, only when you click it. To update, download the new setup and run
-it over the old one: your settings and shows are kept.
+From version 2.1, Eventure looks here by itself, about once a day, and offers **Update now** when there is a newer
+version (it downloads the setup, installs it and opens Eventure again; your settings and shows are kept). You can
+switch this off in **File → Preferences…**; **Help → Check for updates** checks at once. Version 2.0 does not check by
+itself: download the new setup and run it over the old one.
 
 ## Good to know
-- Eventure never connects to the internet by itself.
+- The only thing Eventure sends to the internet is the update check (this page sees your internet address, as any
+  web page does; nothing else is sent). You can switch it off in Preferences.
 - It includes FFmpeg (GPL). The exact source code of the FFmpeg version inside each release is attached to
   that release. The licences of everything Eventure uses are in **Help → About → Licences**.
 - If something goes wrong, the window that opens can save a small report (no photos) to send to whoever
@@ -65,14 +69,17 @@ it over the old one: your settings and shows are kept.
 - כיתובים ושקופיות טקסט, עם סגנונות, אימוג׳י בצבע ועברית כמו שצריך.
 - תנועת קן ברנס, הרבה סוגי מעברים, סרטוני הבזק עדשה משלכם, חיתוך.
 - ייצוא ל-MP4 (למחשב או לוואטסאפ) או לתיקייה ל-Adobe Premiere Pro.
+- כמה תמונות בשקופית אחת (קולאז'ים), עם הזזה ביד; ייבוא מצגות PowerPoint.
 - *איסוף פרויקט* מכניס מצגת עם כל התמונות והמוזיקה שלה לתיקייה אחת, כדי להעביר למחשב אחר.
 
 ## עדכונים
-**עזרה ← בדיקת עדכונים** מציץ לכאן, רק כשלוחצים. כדי לעדכן, מורידים את ההתקנה החדשה ומפעילים אותה מעל הישנה:
-ההגדרות והמצגות נשמרות.
+מגרסה 2.1, Eventure מציצה לכאן בעצמה, בערך פעם ביום, ומציעה **עדכון עכשיו** כשיש גרסה חדשה (היא מורידה את ההתקנה,
+מתקינה ופותחת את Eventure שוב; ההגדרות והמצגות נשמרות). אפשר לכבות את זה ב**קובץ ← העדפות...**; **עזרה ← בדיקת
+עדכונים** בודקת מיד. גרסה 2.0 לא בודקת בעצמה: מורידים את ההתקנה החדשה ומפעילים אותה מעל הישנה.
 
 ## טוב לדעת
-- Eventure לא מתחברת לאינטרנט בעצמה.
+- הדבר היחיד ש-Eventure שולחת לאינטרנט הוא בדיקת העדכון (הדף הזה רואה את כתובת האינטרנט שלכם, כמו כל דף אינטרנט; שום דבר
+  אחר לא נשלח). אפשר לכבות אותה בהעדפות.
 - היא כוללת את FFmpeg (GPL). קוד המקור המדויק של גרסת FFmpeg שבכל גרסה מצורף לאותה גרסה. הרישיונות של כל מה
   ש-Eventure משתמשת בו נמצאים ב**עזרה ← אודות ← רישיונות**.
 - אם משהו משתבש, החלון שנפתח יכול לשמור דוח קטן (בלי תמונות) לשליחה למי שמטפל ב-Eventure.
